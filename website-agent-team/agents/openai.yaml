@@ -1,0 +1,4 @@
+version: 1
+display_name: Website Agent Team
+short_description: Parallel website-building team with shared awareness
+default_prompt: Build this website with a coordinator and parallel workers that stay aware of each other through clear ownership and a shared board.
